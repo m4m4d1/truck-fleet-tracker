@@ -35,7 +35,7 @@ and forth: light CDD trucks, tronton rigid trucks and tractor-trailers.
 ## Roadmap this week
 
 - [x] Mon: scaffold, corridors and data model
-- [ ] Tue: truck simulator and storage
+- [x] Tue: truck simulator and storage
 - [ ] Wed: REST API, trip analytics and alerts
 - [ ] Thu: dashboard
 - [ ] Fri: map and alerts panel
