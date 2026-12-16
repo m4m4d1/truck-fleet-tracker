@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- REST API: trucks, trips, GPS history, summary, alerts and ingest endpoints for trips and GPS pings (`/docs` for details).
+- Trip analytics: progress, ETA, delay, fuel, driver hours (UU 22/2009) and axle-load (ODOL) checks with alerts.
 - Trip simulator (congestion, climbs, rest breaks and co-driver swaps, breakdowns, overloading) and SQLite storage
   (`python -m app.simulator --hours 72`).
 - Project scaffold, 4 freight corridors (Trans-Java, Jakarta–Bandung, Trans-Sumatra, Lintas Timur), 20 trucks and the telemetry and trip data model.
