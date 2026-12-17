@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truck Fleet Tracking System · Indonesia</title>
+<meta name="description" content="Truck fleet tracking on Java and Sumatra corridors: live position, ETA and delay, fuel, driver hours and overloading (ODOL) checks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="logo" aria-hidden="true">➜</div>
+    <div class="title">
+      <h1><span class="t-en">Truck Fleet Tracking System</span><span class="t-id">Sistem Pelacakan Armada Truk</span></h1>
+      <p><span class="t-en">Java &amp; Sumatra corridors · ODOL and driver-hours checks (UU 22/2009)</span><span class="t-id">Koridor Jawa &amp; Sumatra · Pemeriksaan ODOL dan jam mengemudi (UU 22/2009)</span></p>
+    </div>
+    <div class="top-right">
+      <span class="pill demo-pill"><span class="t-en">Demo · simulated data</span><span class="t-id">Demo · data simulasi</span></span>
+      <span class="pill" id="updated">…</span>
+      <button class="lang" type="button" aria-label="Switch language"><span data-l="en">EN</span><span data-l="id">ID</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="kpis" id="kpis" aria-label="Summary"></section>
+
+  <section class="grid">
+    <div class="panel">
+      <h2><span class="t-en">Fleet</span><span class="t-id">Armada</span>
+        <select id="corridor-filter" aria-label="Corridor"><option value="">All corridors / Semua koridor</option></select>
+        <span class="muted"><span class="t-en">click a row for details</span><span class="t-id">klik baris untuk detail</span></span></h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th><span class="t-en">Truck</span><span class="t-id">Truk</span></th>
+            <th><span class="t-en">State</span><span class="t-id">Kondisi</span></th>
+            <th><span class="t-en">Trip</span><span class="t-id">Perjalanan</span></th>
+            <th><span class="t-en">Progress</span><span class="t-id">Progres</span></th>
+            <th class="num">ETA</th>
+            <th class="num"><span class="t-en">Delay</span><span class="t-id">Selisih</span></th>
+            <th class="num">km/h</th>
+          </tr></thead>
+          <tbody id="truck-rows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel" id="detail">
+      <div class="detail-head">
+        <div>
+          <h3 id="d-name">…</h3>
+          <div class="muted" id="d-where"></div>
+          <div id="d-status"></div>
+        </div>
+        <div class="big-index"><b id="d-delay">–</b><div class="muted"><span class="t-en">min vs timetable</span><span class="t-id">menit vs jadwal</span></div></div>
+      </div>
+      <div class="route" id="d-route"></div>
+      <div class="params" id="d-params"></div>
+      <h4><span class="t-en">Drivers (driving / continuous)</span><span class="t-id">Pengemudi (mengemudi / tanpa henti)</span></h4>
+      <ul class="drivers" id="d-drivers"></ul>
+      <div class="chart-box"><canvas id="d-chart" aria-label="Speed and distance, last 24 hours"></canvas></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="t-en">Fictional fleet, simulated data. Limits: UU 22/2009 Art. 19 and 90; JBI and tolerance are assumptions. Open source (MIT).</span>
+  <span class="t-id">Armada fiktif, data simulasi. Batas: UU 22/2009 Pasal 19 dan 90; JBI dan toleransi adalah asumsi. Sumber terbuka (MIT).</span>
+  <a href="https://github.com/m4m4d1/truck-fleet-tracker">GitHub</a>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
