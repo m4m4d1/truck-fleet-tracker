@@ -38,7 +38,7 @@ and forth: light CDD trucks, tronton rigid trucks and tractor-trailers.
 - [x] Tue: truck simulator and storage
 - [x] Wed: REST API, trip analytics and alerts
 - [x] Thu: dashboard
-- [ ] Fri: map and alerts panel
+- [x] Fri: map and alerts panel
 - [ ] Sat: Docker, tests and documentation
 - [ ] Sun: live demo and v1.0 release
 
