@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Dockerfile, tests for the trip and GPS ingest endpoints and API key, and full documentation.
 - Corridor map with live truck positions and rest stops, and a 24-hour alerts panel linked to the truck detail.
 - Bilingual (EN/ID) dashboard: fleet summary, truck table with corridor filter, trip detail with 24-hour speed chart.
 - REST API: trucks, trips, GPS history, summary, alerts and ingest endpoints for trips and GPS pings (`/docs` for details).
