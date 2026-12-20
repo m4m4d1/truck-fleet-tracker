@@ -9,6 +9,8 @@ axle load and gross weight (the *ODOL*, over-dimension over-load, problem).
 > Week 8 of Nusantara Intel: one new open-source
 > information system for Indonesia every week, built in public one step per day.
 
+**Live demo:** https://m4m4d1.github.io/truck-fleet-tracker/ (simulated data)
+
 ## Features
 
 - **4 real corridors** drawn as polylines of real towns: Jakarta–Surabaya (Trans-Java toll road),
@@ -135,7 +137,7 @@ road classes of the corridors (all treated as Class I) should be checked against
 road class decisions. Check UU 22/2009 and its implementing regulations before using these
 limits for enforcement or other official purposes.
 
-## Roadmap this week
+## Built this week
 
 - [x] Mon: scaffold, corridors and data model
 - [x] Tue: truck simulator and storage
@@ -143,7 +145,7 @@ limits for enforcement or other official purposes.
 - [x] Thu: dashboard
 - [x] Fri: map and alerts panel
 - [x] Sat: Docker, tests and documentation
-- [ ] Sun: live demo and v1.0 release
+- [x] Sun: live demo and v1.0 release
 
 ## License
 

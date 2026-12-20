@@ -1,7 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.0.0
 
+First release.
+
+- Live demo on GitHub Pages, built from a static snapshot of the API (`python -m app.export_demo`).
 - Dockerfile, tests for the trip and GPS ingest endpoints and API key, and full documentation.
 - Corridor map with live truck positions and rest stops, and a 24-hour alerts panel linked to the truck detail.
 - Bilingual (EN/ID) dashboard: fleet summary, truck table with corridor filter, trip detail with 24-hour speed chart.
